@@ -1,0 +1,12 @@
+{
+  "announcement": "📢 امتحان الفيزياء يوم الاثنين الساعة 9 صباحًا.",
+  "lesson": {
+    "title": "📘 درس اليوم",
+    "content": "موضوع: قوانين الديناميكا الحرارية"
+  },
+  "resources": [
+    { "name": "ملخص الرياضيات PDF", "link": "math.pdf" },
+    { "name": "فيديو شرح الكيمياء", "link": "https://youtube.com/example" },
+    { "name": "مقالة عن الطاقة الشمسية", "link": "solar.html" }
+  ]
+}

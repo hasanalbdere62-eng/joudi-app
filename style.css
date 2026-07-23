@@ -1,0 +1,56 @@
+body {
+  font-family: "Tahoma", sans-serif;
+  margin: 0; padding: 0;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: #fff; text-align: center;
+}
+
+/* شاشة التحميل */
+#splash-screen {
+  position: fixed; top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(to bottom, #1e3c72, #2a5298);
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  z-index: 9999; animation: waves 6s linear infinite;
+}
+#splash-screen img {
+  width: 180px; border-radius: 50%;
+  box-shadow: 0 0 20px #ffd700;
+  margin-bottom: 20px; animation: float 3s ease-in-out infinite;
+}
+@keyframes float { 0%{transform:translateY(0)}50%{transform:translateY(-15px)}100%{transform:translateY(0)} }
+@keyframes waves { 0%{background-position:0 0}100%{background-position:1000px 0} }
+#splash-screen h2, #splash-screen p { opacity:0; animation: fadeIn 2s forwards; }
+#splash-screen h2 { animation-delay:0.5s; } #splash-screen p { animation-delay:1.5s; }
+@keyframes fadeIn { to { opacity:1; } }
+
+/* المحتوى */
+header { padding:20px; }
+.logo { width:150px; border-radius:50%; box-shadow:0 0 15px #ffd700; }
+h1 { color:#ffd700; margin-top:10px; }
+
+#students {
+  background: rgba(255,255,255,0.1);
+  padding:20px; margin:20px auto;
+  border-radius:12px; box-shadow:0 0 15px rgba(255,215,0,0.6);
+}
+#students h2 { color:#ffd700; margin-bottom:15px; }
+.announcement, .lesson, .resources {
+  background: rgba(0,0,0,0.4);
+  padding:15px; margin:10px 0; border-radius:8px;
+}
+.announcement h3, .lesson h3, .resources h3 { color:#ffd700; }
+.resources ul { list-style:none; padding:0; }
+.resources li { margin:5px 0; }
+.resources a { color:#fff; text-decoration:underline; }
+
+button {
+  background:#ffd700; color:#000;
+  border:none; padding:10px 20px;
+  font-size:16px; cursor:pointer;
+  border-radius:8px; transition:0.3s;
+}
+button:hover { background:#fff; color:#000; }
+
+footer { background:rgba(0,0,0,0.6); padding:10px; font-size:14px; }

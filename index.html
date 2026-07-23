@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مؤسسة جودي الكوفة العلمية</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#ffd700">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js");
+    }
+  </script>
+</head>
+<body>
+  <!-- شاشة التحميل -->
+  <div id="splash-screen">
+    <img src="icon-512.png" alt="شعار مؤسسة جودي الكوفة العلمية">
+    <h2>مؤسسة جودي الكوفة العلمية</h2>
+    <p>جارٍ التحميل...</p>
+  </div>
+
+  <!-- المحتوى الرئيسي -->
+  <div id="main-content" style="display:none;">
+    <header>
+      <img src="icon-512.png" alt="شعار المؤسسة" class="logo">
+      <h1>مؤسسة جودي الكوفة العلمية</h1>
+      <p>لدراسة المستقبل وتبسيط المعرفة</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>رؤيتنا</h2>
+        <p>نحو مجتمع علمي يربط الماضي بالمستقبل ويبسّط المعرفة للجميع.</p>
+      </section>
+
+      <section>
+        <h2>خدماتنا</h2>
+        <ul>
+          <li>دورات علمية وتدريبية</li>
+          <li>أبحاث ودراسات مستقبلية</li>
+          <li>مكتبة رقمية مفتوحة</li>
+        </ul>
+      </section>
+
+      <!-- قسم الطلاب -->
+      <section id="students">
+        <h2>لوحة الطلاب</h2>
+        <div class="announcement">
+          <h3>📢 إعلان جديد</h3>
+          <p id="announcement">سيتم تحميل الإعلان من JSON...</p>
+        </div>
+
+        <div class="lesson">
+          <h3 id="lessonTitle">📘 درس اليوم</h3>
+          <p id="lessonContent">سيتم تحميل الدرس من JSON...</p>
+        </div>
+
+        <div class="resources">
+          <h3>📂 مصادر تعليمية</h3>
+          <ul id="resourcesList"></ul>
+        </div>
+        <button id="refreshBtn">🔄 تحديث البيانات</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 مؤسسة جودي الكوفة العلمية</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
